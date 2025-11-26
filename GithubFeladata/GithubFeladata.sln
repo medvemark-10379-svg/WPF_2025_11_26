@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GithubFeladata", "GithubFeladata\GithubFeladata.csproj", "{388AABEE-B48A-45FB-95E2-27D8CFD18CBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{388AABEE-B48A-45FB-95E2-27D8CFD18CBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{388AABEE-B48A-45FB-95E2-27D8CFD18CBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{388AABEE-B48A-45FB-95E2-27D8CFD18CBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{388AABEE-B48A-45FB-95E2-27D8CFD18CBD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CA295BB3-F238-4A5D-965B-119F6B0198CA}
+	EndGlobalSection
+EndGlobal
